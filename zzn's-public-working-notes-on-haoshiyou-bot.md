@@ -1,4 +1,8 @@
+## 2017-12-03 
+ - updated model
+
 ## 2017-11-22
+ - added cronjob to send listings to groups every half a day.
 
 ## 2017-11-19 - 2017-11-21
  - #operation
